@@ -26,6 +26,9 @@ So far, everything normally works as expected on Android (launching, projects, a
 ## Credits & Upstream Project
 - **Original Software:** [bridge-core/editor](https://github.com/bridge-core/editor)
 - **Android Packaging:** Jonas (`jonschii4`)
+## Support
+You can support me with subscribing my YouTube cannel: 
+https://youtube.com/@jonaskab000
 
 ## License
 This repository is licensed under the **GNU General Public License v3.0 (GPL-3.0)**, matching the license of the original `bridge-core/editor` project.
